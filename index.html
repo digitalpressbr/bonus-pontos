@@ -79,7 +79,7 @@
 <script>
   var codigo = "";
   var aviso = document.getElementById("aviso"), caixa = document.getElementById("codigo");
-  fetch("BonusPontos.js").then(function (r) { return r.text(); }).then(function (t) { codigo = t; caixa.value = t; });
+  fetch("instalar.js").then(function (r) { return r.text(); }).then(function (t) { codigo = t; caixa.value = t; });
   document.getElementById("copiar").addEventListener("click", function () {
     if (!codigo) { aviso.textContent = "Ainda carregando, toque de novo."; return; }
     var deu = function () { aviso.textContent = "Copiado. Agora abra o Scriptable e cole."; };
