@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-17T23:42:18Z",
+  "at": "2026-12-18T00:01:09Z",
   "items": [
     {
       "from": "Livelo",
@@ -7,15 +7,45 @@
       "pct": 100,
       "until": "2026-12-18",
       "note": "Máximo com Clube Azul 60+ meses, 40% sem clube",
-      "url": "https://milhanews.com.br/2026/12/16/azul-da-ate-70-de-bonus-na-transferencia-de-bancos-ate-18-12/"
+      "url": "https://www.milhanews.com.br/2026/12/16/azul-da-ate-70-de-bonus-na-transferencia-de-bancos-ate-18-12/"
     },
     {
       "from": "Livelo",
       "to": "Smiles",
       "pct": 80,
       "until": "2026-12-18",
-      "note": "Máximo p/ Clube Smiles, Diamante e Magno; 40% sem clube",
-      "url": "https://milhanews.com.br/2026/12/17/livelo-da-ate-80-de-bonus-na-transferencia-para-a-smiles-ate-18-12/"
+      "note": "Máximo com Clube Smiles, Diamante ou Magno, 40% sem clube",
+      "url": "https://www.milhanews.com.br/2026/12/17/livelo-da-ate-80-de-bonus-na-transferencia-para-a-smiles-ate-18-12/"
+    }
+  ],
+  "others": [
+    {
+      "from": "Livelo",
+      "to": "LATAM Pass",
+      "status": "none",
+      "pct": null,
+      "date": null
+    },
+    {
+      "from": "Esfera",
+      "to": "Smiles",
+      "status": "ended",
+      "pct": 80,
+      "date": "2026-12-16"
+    },
+    {
+      "from": "Esfera",
+      "to": "Azul Fidelidade",
+      "status": "none",
+      "pct": null,
+      "date": null
+    },
+    {
+      "from": "Esfera",
+      "to": "LATAM Pass",
+      "status": "none",
+      "pct": null,
+      "date": null
     }
   ]
 }
