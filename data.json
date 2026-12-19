@@ -1,24 +1,21 @@
 {
-  "at": "2026-12-18T10:10:52Z",
-  "items": [
-    {
-      "from": "Livelo",
-      "to": "Azul Fidelidade",
-      "pct": 100,
-      "until": "2026-12-18",
-      "note": "Máximo Clube Azul 60+ meses, 40% sem clube",
-      "url": "https://milhanews.com.br/2026/12/16/azul-da-ate-70-de-bonus-na-transferencia-de-bancos-ate-18-12/"
-    },
+  "at": "2026-12-19T10:10:33Z",
+  "items": [],
+  "others": [
     {
       "from": "Livelo",
       "to": "Smiles",
+      "status": "ended",
       "pct": 80,
-      "until": "2026-12-18",
-      "note": "Máximo Clube/Diamante/Magno, 40% sem clube",
-      "url": "https://milhanews.com.br/2026/12/17/livelo-da-ate-80-de-bonus-na-transferencia-para-a-smiles-ate-18-12/"
-    }
-  ],
-  "others": [
+      "date": "2026-12-18"
+    },
+    {
+      "from": "Livelo",
+      "to": "Azul Fidelidade",
+      "status": "ended",
+      "pct": 100,
+      "date": "2026-12-18"
+    },
     {
       "from": "Livelo",
       "to": "LATAM Pass",
