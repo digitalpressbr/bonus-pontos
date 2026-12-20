@@ -1,14 +1,16 @@
 {
-  "at": "2026-12-19T10:10:33Z",
-  "items": [],
-  "others": [
+  "at": "2026-12-20T10:10:55Z",
+  "items": [
     {
       "from": "Livelo",
       "to": "Smiles",
-      "status": "ended",
       "pct": 80,
-      "date": "2026-12-18"
-    },
+      "until": "2026-12-20",
+      "note": "Máximo com Clube Smiles/Diamante/Magno, 40% sem clube",
+      "url": "https://pontospravoar.com/prorrogou-smiles-oferece-ate-80-porcento-bonus-transferencia-pontos-parceiros/"
+    }
+  ],
+  "others": [
     {
       "from": "Livelo",
       "to": "Azul Fidelidade",
