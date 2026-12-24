@@ -1,16 +1,14 @@
 {
-  "at": "2026-12-23T10:10:43Z",
-  "items": [
+  "at": "2026-12-24T10:10:41Z",
+  "items": [],
+  "others": [
     {
       "from": "Livelo",
       "to": "Smiles",
+      "status": "ended",
       "pct": 90,
-      "until": "2026-12-23",
-      "note": "Só clientes selecionados por e-mail; sem clube: não informad",
-      "url": "https://www.melhorescartoes.com.br/bonus-smiles-selecionados-90-dez26.html"
-    }
-  ],
-  "others": [
+      "date": "2026-12-23"
+    },
     {
       "from": "Livelo",
       "to": "Azul Fidelidade",
