@@ -1,14 +1,16 @@
 {
-  "at": "2026-12-28T10:10:31Z",
-  "items": [],
-  "others": [
+  "at": "2026-12-29T10:10:29Z",
+  "items": [
     {
       "from": "Livelo",
       "to": "Smiles",
-      "status": "ended",
-      "pct": 90,
-      "date": "2026-12-23"
-    },
+      "pct": 80,
+      "until": "2026-12-29",
+      "note": "80% Clube Smiles, Magno e Diamante; 40% sem clube",
+      "url": "https://www.milhanews.com.br/2026/12/28/livelo-smiles-80-de-bonus-na-transferencia-ate-29-12/"
+    }
+  ],
+  "others": [
     {
       "from": "Livelo",
       "to": "Azul Fidelidade",
