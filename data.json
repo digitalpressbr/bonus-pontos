@@ -1,16 +1,14 @@
 {
-  "at": "2026-12-30T10:10:39Z",
-  "items": [
+  "at": "2026-12-31T10:10:32Z",
+  "items": [],
+  "others": [
     {
       "from": "Livelo",
       "to": "Smiles",
+      "status": "ended",
       "pct": 80,
-      "until": "2026-12-30",
-      "note": "Máx. Clube Smiles, Magno, Diamante; 40% sem clube",
-      "url": "https://www.melhoresdestinos.com.br/milhas/pontos-dinheiro-livelo-smiles-bonus-28dez26"
-    }
-  ],
-  "others": [
+      "date": "2026-12-30"
+    },
     {
       "from": "Livelo",
       "to": "Azul Fidelidade",
